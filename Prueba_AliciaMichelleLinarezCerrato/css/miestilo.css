@@ -1,0 +1,116 @@
+body {
+    background-color: beige;
+}
+
+#intro {
+    background: url(../img/fondo.jpg);
+    background-size: cover;
+    position: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+#intro h1 {
+    color: #124265;
+    font-weight: bold;
+}
+
+#intro button {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 5px;
+}
+
+#about {
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+}
+
+#about h3 {
+    color: #124265;
+    font-weight: bold;
+}
+
+.icono {
+    font-size: 35px;
+    color: rgb(29, 83, 133);
+    text-align: center;
+}
+
+.gris {
+    color: gray;
+}
+
+#about i {
+    color: rgb(15, 116, 198);
+}
+
+
+#about button {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 5px;
+}
+
+#logos {
+    background-color: rgb(245, 245, 245);
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#logos img {
+    height: 40px;
+    width: auto;
+}
+
+#call {
+    background-color: rgb(15, 116, 198);
+    padding: 50px;
+    color: white;
+}
+
+#call i {
+    font-size: 30px;
+}
+
+#call button {
+    color: white;
+    border-color: white;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 5px;
+}
+
+#mapa {
+    padding-top: 60px;
+    padding-bottom: 100px;
+}
+
+#mapa h3 {
+    color: #124265;
+    font-weight: bold;
+}
+
+.huella {
+    color: rgb(15, 116, 198);
+    font-size: 35px;
+    text-align: center;
+}
+
+.icono_caja {
+    font-size: 25px;
+    color: rgb(15, 116, 198);
+    background-color: #e7f1fd;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+
+#footer {
+    background-color: rgb(245, 245, 245);
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
